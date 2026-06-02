@@ -1,0 +1,142 @@
+══════════════════════════════════════════════════════════════
+       PRODUCT MANAGEMENT SYSTEM
+══════════════════════════════════════════════════════════════
+  1. Add Product
+  2. View All Products
+  3. Total Quantity
+  4. Total Inventory Value
+  5. Search Product
+  6. Update Product
+  7. Delete Product
+  0. Exit
+──────────────────────────────────────────────────────────────
+  Enter your choice: 2
+
+══════════════════════════════════════════════════════════════
+  ALL PRODUCTS
+══════════════════════════════════════════════════════════════
+  ID    Name                    Qty    Price (₹)      Value (₹)
+──────────────────────────────────────────────────────────────
+  1     Laptop                   10     55,000.00      550,000.00
+  2     Mouse                    50        850.00       42,500.00
+  3     Keyboard                 30      1,200.00       36,000.00
+  4     Monitor                  15     12,500.00      187,500.00
+  5     USB Hub                  25        650.00       16,250.00
+──────────────────────────────────────────────────────────────
+  Total products listed: 5
+
+  Press Enter to return to menu...
+
+══════════════════════════════════════════════════════════════
+       PRODUCT MANAGEMENT SYSTEM
+══════════════════════════════════════════════════════════════
+  Enter your choice: 1
+
+══════════════════════════════════════════════════════════════
+  ADD NEW PRODUCT
+══════════════════════════════════════════════════════════════
+  Enter product name : Webcam
+  Enter quantity     : 20
+  Enter price (₹)   : 2500
+
+  ✔  'Webcam' added successfully! (ID: 6)
+
+  Press Enter to return to menu...
+
+══════════════════════════════════════════════════════════════
+  Enter your choice: 1
+
+══════════════════════════════════════════════════════════════
+  ADD NEW PRODUCT
+══════════════════════════════════════════════════════════════
+  Enter product name : Laptop
+
+  ⚠  'Laptop' already exists. Use Update to modify it.
+
+  Press Enter to return to menu...
+
+══════════════════════════════════════════════════════════════
+  Enter your choice: 3
+
+══════════════════════════════════════════════════════════════
+  TOTAL QUANTITY
+══════════════════════════════════════════════════════════════
+  Total units in inventory : 150
+
+  Press Enter to return to menu...
+
+══════════════════════════════════════════════════════════════
+  Enter your choice: 4
+
+══════════════════════════════════════════════════════════════
+  TOTAL INVENTORY VALUE
+══════════════════════════════════════════════════════════════
+  Total inventory value : ₹8,82,250.00
+
+  Press Enter to return to menu...
+
+══════════════════════════════════════════════════════════════
+  Enter your choice: 5
+
+══════════════════════════════════════════════════════════════
+  SEARCH PRODUCT
+══════════════════════════════════════════════════════════════
+  Enter product name to search: key
+
+  Found 1 result(s):
+
+  ID    Name                    Qty    Price (₹)
+──────────────────────────────────────────────────────────────
+  3     Keyboard                 30      1,200.00
+──────────────────────────────────────────────────────────────
+
+  Press Enter to return to menu...
+
+══════════════════════════════════════════════════════════════
+  Enter your choice: 6
+
+══════════════════════════════════════════════════════════════
+  UPDATE PRODUCT
+══════════════════════════════════════════════════════════════
+  Enter the product name to update: Mouse
+
+  Current details → Name: Mouse | Qty: 50 | Price: ₹850.00
+  (Press Enter to keep the current value)
+
+  New name      :
+  New quantity  : 60
+  New price (₹) : 900
+
+  ✔  Product updated successfully!
+
+  Press Enter to return to menu...
+
+══════════════════════════════════════════════════════════════
+  Enter your choice: 7
+
+══════════════════════════════════════════════════════════════
+  DELETE PRODUCT
+══════════════════════════════════════════════════════════════
+  Enter the product name to delete: USB Hub
+  Are you sure you want to delete 'USB Hub'? (yes/no): yes
+
+  ✔  'USB Hub' deleted successfully.
+
+  Press Enter to return to menu...
+
+══════════════════════════════════════════════════════════════
+  Enter your choice: 5
+
+══════════════════════════════════════════════════════════════
+  SEARCH PRODUCT
+══════════════════════════════════════════════════════════════
+  Enter product name to search: USB Hub
+
+  ✗  No product found matching 'USB Hub'.
+
+  Press Enter to return to menu...
+
+══════════════════════════════════════════════════════════════
+  Enter your choice: 0
+
+  Thank you for using Product Management System. Goodbye!
